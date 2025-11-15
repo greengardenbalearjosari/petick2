@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garden Oasis Malang</title>
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin:0;
+        font-family:'Inter', sans-serif;
+        color:#0a1a2f;
+        background:#f3f7fc;
+    }
+
+    /* NAVBAR */
+    nav {
+        position:fixed;
+        top:0;
+        width:100%;
+        background:#092c57;
+        color:white;
+        padding:18px 40px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        z-index:100;
+        box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    }
+    nav a {
+        color:white;
+        text-decoration:none;
+        margin-left:25px;
+        font-weight:600;
+    }
+
+    /* HERO */
+    .hero {
+        height:100vh;
+        background:url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+        display:flex;
+        align-items:center;
+        justify-content:flex-start;
+        padding-left:65px;
+        color:white;
+        text-shadow:0 3px 20px rgba(0,0,0,0.5);
+    }
+    .hero h1 {
+        font-size:3.5rem;
+        max-width:600px;
+    }
+    .btn {
+        padding:14px 28px;
+        border-radius:8px;
+        background:#f1c74c;
+        color:#092c57;
+        text-decoration:none;
+        font-weight:700;
+        display:inline-block;
+        margin-top:20px;
+        transition:0.25s;
+    }
+    .btn:hover {
+        background:#ffdd7a;
+    }
+
+    /* SECTION */
+    section {
+        padding:90px 10%;
+    }
+    h2 {
+        font-size:2rem;
+        margin-bottom:15px;
+        color:#092c57;
+    }
+    .subtitle {
+        color:#4c5f7a;
+        margin-bottom:50px;
+    }
+
+    /* FEATURES */
+    .features {
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:30px;
+    }
+    .feat-box {
+        background:white;
+        padding:25px;
+        border-radius:12px;
+        box-shadow:0 6px 20px rgba(0,0,0,0.06);
+        text-align:center;
+    }
+    .feat-box img {
+        width:100%;
+        border-radius:10px;
+        margin-bottom:15px;
+    }
+
+    /* GALLERY */
+    .gallery {
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:20px;
+    }
+    .gallery img {
+        width:100%;
+        border-radius:10px;
+        object-fit:cover;
+        height:250px;
+    }
+
+    /* CTA */
+    .cta {
+        text-align:center;
+        padding:120px 10%;
+        background:#092c57;
+        color:white;
+    }
+    .cta .btn {
+        background:#f1c74c;
+        color:#092c57;
+    }
+
+    /* FOOTER */
+    footer {
+        background:#071d39;
+        padding:20px;
+        color:white;
+        text-align:center;
+        font-size:0.9rem;
+    }
+
+    @media(max-width:900px){
+        .features, .gallery {
+            grid-template-columns:1fr 1fr;
+        }
+        .hero h1 {font-size:2.5rem;}
+    }
+    @media(max-width:600px){
+        .features, .gallery {
+            grid-template-columns:1fr;
+        }
+        nav {
+            padding:12px 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="logo">🌿 Garden Oasis Malang</div>
+    <div class="menu">
+        <a href="#fitur">Fitur</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Miliki Ruang Hijau & Tenang di Sudut Kota Malang</h1>
+        <a class="btn" href="#kontak">Hubungi Kami</a>
+    </div>
+</div>
+
+<!-- FEATURES -->
+<section id="fitur">
+    <h2>Kenapa Memilih Kami?</h2>
+    <p class="subtitle">Solusi properti kebun modern yang nyaman, produktif, dan bernilai investasi.</p>
+
+    <div class="features">
+        <div class="feat-box">
+            <img src="https://images.unsplash.com/photo-1474224017046-182ece80b263?auto=format&fit=crop&w=800&q=80">
+            <h3>Lokasi Strategis</h3>
+            <p>Akses mudah dekat kota dengan udara sejuk alami.</p>
+        </div>
+        <div class="feat-box">
+            <img src="https://images.unsplash.com/photo-1501877008226-4fca48ee50c1?auto=format&fit=crop&w=800&q=80">
+            <h3>Lahan Produktif</h3>
+            <p>Cocok untuk kebun buah, sayur, atau agro wisata kecil.</p>
+        </div>
+        <div class="feat-box">
+            <img src="https://images.unsplash.com/photo-1524593038004-2f548df9b6ef?auto=format&fit=crop&w=800&q=80">
+            <h3>Legalitas Aman</h3>
+            <p>Surat lengkap, proses cepat & aman.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="galeri">
+    <h2>Galeri Kebun</h2>
+    <p class="subtitle">Beberapa contoh suasana alami dan asri yang bisa Anda miliki.</p>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1529123701830-694f3f45d3f5?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=800&q=80">
+        <img src="https://images.unsplash.com/photo-1459664018906-085c36f472af?auto=format&fit=crop&w=800&q=80">
+    </div>
+</section>
+
+<!-- CTA -->
+<div class="cta" id="kontak">
+    <h2>Tertarik Memiliki Kebun Pribadi?</h2>
+    <p class="subtitle" style="color:#e1e4eb;">Kami siap membantu mulai dari survei lokasi sampai legalitas.</p>
+    <a href="https://wa.me/6281234567890" class="btn">Hubungi via WhatsApp</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 Garden Oasis Malang. Semua Hak Dilindungi.
+</footer>
+
+</body>
+</html>
